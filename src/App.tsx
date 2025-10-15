@@ -3,7 +3,7 @@ import Navbar from "./static/Navbar";
 
 function App() {
   return (
-    <div className="bg-[#101010]">
+    <div className="bg-[#101010] max-w-[1920px] mx-auto">
       <div className="flex justify-end items-start max-md:hidden">
         <img src="/images/topright.png" alt="" />
       </div>
